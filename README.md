@@ -15,34 +15,34 @@ Great resources:
 The leaderboard is regenerated daily from the GitHub API and keeps historical snapshots in [`stats/stats-history.json`](./stats/stats-history.json). It includes only tools with a public GitHub repository.
 
 <!-- DAILY_TABLE:START -->
-## GitHub activity leaderboard — 2026-12-01
+## GitHub activity leaderboard — 2026-12-03
 
 Ranked by GitHub stars. Activity fields are fetched daily from the GitHub API.
 
 | # | Tool | ★ Stars | Contributors ≥20 | Contributors ≥100 | Last push |
 | ---: | --- | ---: | ---: | ---: | --- |
-| 1 | [OpenCode](https://github.com/anomalyco/opencode) | 230,468 | 40 | 23 | today |
-| 2 | [Orca](https://github.com/stablyai/orca) | 149,343 | 22 | 12 | today |
-| 3 | [t3 code](https://github.com/pingdotgg/t3code) | 86,177 | 44 | 14 | today |
-| 4 | [Warp](https://github.com/warpdotdev/warp) | 66,198 | 29 | 5 | today |
-| 5 | [AionUi](https://github.com/iOfficeAI/AionUi) | 34,611 | 24 | 10 | 26d ago |
-| 6 | [Paseo](https://github.com/getpaseo/paseo) | 26,586 | 5 | 3 | today |
-| 7 | [Happy](https://github.com/slopus/happy) | 24,932 | 7 | 5 | today |
-| 8 | [Paradev (formerly Superset)](https://github.com/ParadevAI/Paradev) | 17,043 | 8 | 4 | today |
-| 9 | [Orchestrator.inc (formerly Agent Orchestrator)](https://github.com/OrchestratorInc/agent-orchestrator) | 15,365 | 35 | 13 | today |
-| 10 | [Claude Code UI (CloudCLI)](https://github.com/siteboon/claudecodeui) | 14,875 | 2 | 2 | today |
-| 11 | [OpenChamber](https://github.com/openchamber/openchamber) | 13,454 | 26 | 4 | today |
-| 12 | [Emdash](https://github.com/generalaction/emdash) | 6,330 | 18 | 6 | today |
-| 13 | [bb](https://github.com/get-bb/bb) | 6,276 | 10 | 5 | today |
-| 14 | [MonoCode](https://github.com/hardbeat920/monocode) | 4,251 | 5 | 1 | 19d ago |
-| 15 | [Herdr app](https://github.com/herdrdev/herdr-app) | 3,748 | 1 | 1 | today |
-| 16 | [Herdr UI (herdr-gpui)](https://github.com/penso/herdr-gpui) | 2,404 | 11 | 1 | today |
-| 17 | [Synara](https://github.com/Emanuele-web04/synara) | 2,373 | 17 | 8 | today |
-| 18 | [Ovis](https://github.com/devswha/ovis) | 2,282 | 6 | 1 | today |
-| 19 | [Xum (formerly Mux)](https://github.com/coder/xum) | 2,083 | 10 | 5 | today |
-| 20 | [pi-gui](https://github.com/minghinmatthewlam/pi-gui) | 1,508 | 3 | 1 | 29d ago |
-| 21 | [Jean](https://github.com/coollabsio/jean) | 1,445 | 3 | 1 | today |
-| 22 | [49Agents](https://github.com/alpbahadur/49Agents) | 587 | 2 | 1 | 2026-10-01 |
+| 1 | [OpenCode](https://github.com/anomalyco/opencode) | 230,707 | 40 | 23 | today |
+| 2 | [Orca](https://github.com/stablyai/orca) | 152,155 | 22 | 13 | today |
+| 3 | [t3 code](https://github.com/pingdotgg/t3code) | 87,556 | 45 | 14 | today |
+| 4 | [Warp](https://github.com/warpdotdev/warp) | 66,204 | 29 | 5 | today |
+| 5 | [AionUi](https://github.com/iOfficeAI/AionUi) | 34,633 | 24 | 10 | 28d ago |
+| 6 | [Paseo](https://github.com/getpaseo/paseo) | 26,808 | 5 | 3 | today |
+| 7 | [Happy](https://github.com/slopus/happy) | 24,956 | 7 | 5 | yesterday |
+| 8 | [Paradev (formerly Superset)](https://github.com/ParadevAI/Paradev) | 17,095 | 8 | 4 | today |
+| 9 | [Orchestrator.inc (formerly Agent Orchestrator)](https://github.com/OrchestratorInc/agent-orchestrator) | 15,407 | 35 | 13 | yesterday |
+| 10 | [Claude Code UI (CloudCLI)](https://github.com/siteboon/claudecodeui) | 14,882 | 2 | 2 | 2d ago |
+| 11 | [OpenChamber](https://github.com/openchamber/openchamber) | 13,485 | 28 | 4 | today |
+| 12 | [bb](https://github.com/get-bb/bb) | 6,346 | 11 | 5 | today |
+| 13 | [Emdash](https://github.com/generalaction/emdash) | 6,333 | 18 | 6 | today |
+| 14 | [MonoCode](https://github.com/hardbeat920/monocode) | 4,271 | 5 | 1 | 21d ago |
+| 15 | [Herdr app](https://github.com/herdrdev/herdr-app) | 3,792 | 1 | 1 | yesterday |
+| 16 | [Herdr UI (herdr-gpui)](https://github.com/penso/herdr-gpui) | 2,409 | 11 | 1 | today |
+| 17 | [Synara](https://github.com/Emanuele-web04/synara) | 2,405 | 17 | 8 | yesterday |
+| 18 | [Ovis](https://github.com/devswha/ovis) | 2,300 | 6 | 1 | today |
+| 19 | [Xum (formerly Mux)](https://github.com/coder/xum) | 2,083 | 10 | 5 | yesterday |
+| 20 | [pi-gui](https://github.com/minghinmatthewlam/pi-gui) | 1,513 | 3 | 1 | 2026-11-02 |
+| 21 | [Jean](https://github.com/coollabsio/jean) | 1,450 | 3 | 1 | yesterday |
+| 22 | [49Agents](https://github.com/alpbahadur/49Agents) | 588 | 2 | 1 | 2026-10-01 |
 | 23 | [ADE](https://github.com/arul28/ADE) | 147 | 3 | 1 | today |
 
 [Raw daily JSON](./stats/daily.json) · [Full stats history](./stats/stats-history.json)
