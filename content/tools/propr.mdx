@@ -1,0 +1,24 @@
+---
+key: propr
+name: "ProPR"
+category: "CLI orchestrator"
+website: "https://propr.dev/"
+github: "https://github.com/integry/propr"
+license: "Apache-2.0, open source"
+platform:
+  windows: unknown
+  linux: full
+  macos: unknown
+  android: none
+  ios: none
+pfNote: "Linux/Docker execution host; GitHub and the web dashboard are browser-accessible. No native desktop or mobile app stated."
+parallel: "Configurable concurrency across Claude Code, Codex, OpenCode, Mistral Vibe, and other coding agents"
+isolation: "A separate Docker container, Git worktree and branch per task"
+locality: "Self-hosted on your own Linux/Docker server, or optional ProPR Hosted"
+remote: "Dispatch work via GitHub labels or the web dashboard; no SSH client required for this workflow"
+mobileCtl: "No native mobile app stated; GitHub is the issue and review surface"
+---
+
+ProPR takes labeled GitHub issues through coding and review, opening pull
+requests for humans to review. It orchestrates existing coding agents rather
+than providing its own model.
