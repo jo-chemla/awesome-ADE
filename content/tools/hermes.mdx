@@ -1,0 +1,22 @@
+---
+key: hermes
+name: "Hermes Desktop"
+category: "Agent workspace"
+website: "https://hermes-agent.nousresearch.com"
+github: "https://github.com/NousResearch/hermes-agent"
+license: "MIT, open source"
+platform:
+  windows: full
+  linux: full
+  macos: full
+  android: none
+  ios: none
+pfNote: "Desktop app (Electron, in apps/desktop) for macOS 13+ on Apple Silicon (Intel Macs use the CLI and `hermes desktop`), Windows 11 22H2+ via the Microsoft Store or MSIX (x64/ARM64), and Linux AppImages (x86_64/arm64). On Android it is a Termux command-line package only"
+parallel: "Multiple sessions per project; the agent spawns isolated subagents for parallel workstreams, each with its own provider, model and limits (Settings → Model → Subagents)"
+isolation: "The projects sidebar creates git worktrees or converts branches into them, and each session lists the checkouts its subagents worked in"
+locality: "Both: a local agent, or the desktop app connected to a Hermes gateway on a VPS, GPU box or serverless backend"
+remote: "Desktop can connect to an existing remote Hermes gateway instead of a local install"
+mobileCtl: "No native mobile app; the messaging gateway lets you talk to it from Telegram, Discord, Slack, WhatsApp or Signal on a phone"
+---
+
+Hermes Agent is Nous Research's open-source, self-improving agent: it writes skills from experience, keeps memory across sessions and searches its own past conversations. Hermes Desktop is the official GUI on top of it, with the same config, sessions and skills as the CLI and the gateway. It adds streaming tool output, side-by-side previews, a file browser, voice, and worktree and PR management.
