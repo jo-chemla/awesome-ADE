@@ -9,14 +9,14 @@ platform:
   windows: full
   linux: full
   macos: full
-  android: none
-  ios: none
-pfNote: "Desktop app for macOS (Intel + Apple Silicon), Windows (x64/arm64) and Linux (deb/rpm/AppImage); the TUI, IDE extensions and web UI cover the rest"
+  android: full
+  ios: full
+pfNote: "Desktop app for macOS (Intel + Apple Silicon), Windows (x64/arm64) and Linux (deb/rpm/AppImage); the TUI, IDE extensions and web UI cover the rest. Official mobile app on the App Store (iPhone) and Google Play (Android)"
 parallel: "Multiple sessions per project; primary agents (build, plan) delegate to subagents (general, explore, custom)"
 isolation: "Desktop app can start a new session in the main checkout, an existing worktree, or a freshly created git worktree + branch"
 locality: "Local, with a headless server mode"
 remote: "opencode serve / opencode web expose the server over the network (hostname, mDNS discovery, basic auth); attach a TUI to a remote server"
-mobileCtl: "No official native app; the web UI can be reached from a phone browser. Unaffiliated community clients exist, e.g. dzianisv/opencode-mobile on Android"
+mobileCtl: "Official iPhone (App Store) and Android (Google Play) apps to start, steer and approve sessions from your phone; the web UI also works in a phone browser"
 androidThreads:
   "Remote control of desktop sessions from a phone or the web": "https://github.com/anomalyco/opencode/issues/58368"
   "First-class mobile shell for the web app": "https://github.com/anomalyco/opencode/issues/59069"
