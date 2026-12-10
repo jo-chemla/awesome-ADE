@@ -1,0 +1,22 @@
+---
+key: pi-desktop
+name: "Pi Desktop"
+category: "Agent workspace"
+website: "https://pi-desktop.com"
+github: "https://github.com/FaqFirebase/pi-desktop"
+license: "Apache-2.0, open source"
+platform:
+  windows: beta
+  linux: beta
+  macos: beta
+  android: none
+  ios: none
+pfNote: "Electron app for Linux, macOS and Windows, still alpha (v0.2.3-alpha pre-releases); the macOS and Windows builds are unsigned"
+parallel: "Multiple workspaces in project tabs; each live session runs its own agent process and keeps working in the background, with Mission Control and sidebar activity dots across projects"
+isolation: "New Task can run in an isolated git worktree; multi-repo linked tasks give each repository a new worktree, all on one new branch"
+locality: "Local desktop app driving the pi or omp CLI installed on the machine"
+remote: "No remote/SSH support documented"
+mobileCtl: "No"
+---
+
+Pi Desktop is a community GUI (not built by the Pi or oh-my-pi teams) that runs either the standard `pi` CLI or `omp`, and reads the session histories of both. It includes a diff viewer with commit/push/PR, a file tree, editor and terminal, permission modes with per-workspace rules, and an opt-in "Council" planning mode where Pi, Claude and Codex each draft a plan and Pi merges them.
