@@ -21601,5 +21601,245 @@
         "c100": 5
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "generatedAt": "2026-12-22T11:38:31Z",
+    "tools": [
+      {
+        "key": "49agents",
+        "name": "49Agents",
+        "github": "https://github.com/alpbahadur/49Agents",
+        "stars": 594,
+        "pushedAt": "2026-12-21T14:01:46Z",
+        "c20": 3,
+        "c100": 1
+      },
+      {
+        "key": "ade",
+        "name": "ADE",
+        "github": "https://github.com/arul28/ADE",
+        "stars": 152,
+        "pushedAt": "2026-12-22T10:21:10Z",
+        "c20": 3,
+        "c100": 1
+      },
+      {
+        "key": "agent-orchestrator",
+        "name": "Orchestrator.inc (formerly Agent Orchestrator)",
+        "github": "https://github.com/OrchestratorInc/agent-orchestrator",
+        "stars": 16094,
+        "pushedAt": "2026-12-22T11:38:10Z",
+        "c20": 37,
+        "c100": 13
+      },
+      {
+        "key": "aionui",
+        "name": "AionUi",
+        "github": "https://github.com/iOfficeAI/AionUi",
+        "stars": 34972,
+        "pushedAt": "2026-11-05T05:31:20Z",
+        "c20": 24,
+        "c100": 10
+      },
+      {
+        "key": "bb",
+        "name": "bb",
+        "github": "https://github.com/get-bb/bb",
+        "stars": 6984,
+        "pushedAt": "2026-12-22T10:41:54Z",
+        "c20": 11,
+        "c100": 6
+      },
+      {
+        "key": "claudecodeui",
+        "name": "Claude Code UI (CloudCLI)",
+        "github": "https://github.com/siteboon/claudecodeui",
+        "stars": 15092,
+        "pushedAt": "2026-12-22T11:37:09Z",
+        "c20": 2,
+        "c100": 2
+      },
+      {
+        "key": "emdash",
+        "name": "Emdash",
+        "github": "https://github.com/generalaction/emdash",
+        "stars": 6393,
+        "pushedAt": "2026-12-22T01:21:03Z",
+        "c20": 20,
+        "c100": 6
+      },
+      {
+        "key": "happy",
+        "name": "Happy",
+        "github": "https://github.com/slopus/happy",
+        "stars": 25173,
+        "pushedAt": "2026-12-22T11:34:41Z",
+        "c20": 8,
+        "c100": 5
+      },
+      {
+        "key": "herdr-app",
+        "name": "Herdr app",
+        "github": "https://github.com/herdrdev/herdr-app",
+        "stars": 4305,
+        "pushedAt": "2026-12-21T16:06:17Z",
+        "c20": 1,
+        "c100": 1
+      },
+      {
+        "key": "herdr-gpui",
+        "name": "Herdr UI (herdr-gpui)",
+        "github": "https://github.com/penso/herdr-gpui",
+        "stars": 2483,
+        "pushedAt": "2026-12-22T10:35:01Z",
+        "c20": 13,
+        "c100": 2
+      },
+      {
+        "key": "hermes",
+        "name": "Hermes Desktop",
+        "github": "https://github.com/NousResearch/hermes-agent",
+        "stars": 275357,
+        "pushedAt": "2026-12-22T11:38:37Z",
+        "c20": 174,
+        "c100": 41
+      },
+      {
+        "key": "jean",
+        "name": "Jean",
+        "github": "https://github.com/coollabsio/jean",
+        "stars": 1493,
+        "pushedAt": "2026-12-21T22:39:32Z",
+        "c20": 3,
+        "c100": 1
+      },
+      {
+        "key": "monocode",
+        "name": "MonoCode",
+        "github": "https://github.com/hardbeat920/monocode",
+        "stars": 4516,
+        "pushedAt": "2026-11-12T08:35:54Z",
+        "c20": 5,
+        "c100": 1
+      },
+      {
+        "key": "mux",
+        "name": "Xum (formerly Mux)",
+        "github": "https://github.com/coder/xum",
+        "stars": 2093,
+        "pushedAt": "2026-12-22T08:43:39Z",
+        "c20": 10,
+        "c100": 5
+      },
+      {
+        "key": "openchamber",
+        "name": "OpenChamber",
+        "github": "https://github.com/openchamber/openchamber",
+        "stars": 13958,
+        "pushedAt": "2026-12-22T11:15:13Z",
+        "c20": 30,
+        "c100": 7
+      },
+      {
+        "key": "opencode",
+        "name": "OpenCode",
+        "github": "https://github.com/anomalyco/opencode",
+        "stars": 235237,
+        "pushedAt": "2026-12-22T11:38:32Z",
+        "c20": 44,
+        "c100": 25
+      },
+      {
+        "key": "orca",
+        "name": "Orca",
+        "github": "https://github.com/stablyai/orca",
+        "stars": 203809,
+        "pushedAt": "2026-12-22T11:38:54Z",
+        "c20": 39,
+        "c100": 17
+      },
+      {
+        "key": "orkas",
+        "name": "Orkas",
+        "github": "https://github.com/Orkas-AI/Orkas",
+        "stars": 6466,
+        "pushedAt": "2026-12-21T22:34:24Z",
+        "c20": 8,
+        "c100": 4
+      },
+      {
+        "key": "ovis",
+        "name": "Ovis",
+        "github": "https://github.com/devswha/ovis",
+        "stars": 2465,
+        "pushedAt": "2026-12-22T11:38:35Z",
+        "c20": 7,
+        "c100": 1
+      },
+      {
+        "key": "paradev",
+        "name": "Paradev (formerly Superset)",
+        "github": "https://github.com/ParadevAI/Paradev",
+        "stars": 17634,
+        "pushedAt": "2026-12-22T11:37:59Z",
+        "c20": 8,
+        "c100": 4
+      },
+      {
+        "key": "paseo",
+        "name": "Paseo",
+        "github": "https://github.com/getpaseo/paseo",
+        "stars": 28624,
+        "pushedAt": "2026-12-22T11:35:46Z",
+        "c20": 7,
+        "c100": 3
+      },
+      {
+        "key": "pi-desktop",
+        "name": "Pi Desktop",
+        "github": "https://github.com/FaqFirebase/pi-desktop",
+        "stars": 497,
+        "pushedAt": "2026-12-22T03:12:29Z",
+        "c20": 5,
+        "c100": 1
+      },
+      {
+        "key": "pi-gui",
+        "name": "pi-gui",
+        "github": "https://github.com/minghinmatthewlam/pi-gui",
+        "stars": 1567,
+        "pushedAt": "2026-11-02T16:26:34Z",
+        "c20": 3,
+        "c100": 1
+      },
+      {
+        "key": "synara",
+        "name": "Synara",
+        "github": "https://github.com/Emanuele-web04/synara",
+        "stars": 2467,
+        "pushedAt": "2026-12-21T21:16:26Z",
+        "c20": 18,
+        "c100": 8
+      },
+      {
+        "key": "t3code",
+        "name": "t3 code",
+        "github": "https://github.com/pingdotgg/t3code",
+        "stars": 108265,
+        "pushedAt": "2026-12-22T11:38:16Z",
+        "c20": 62,
+        "c100": 17
+      },
+      {
+        "key": "warp",
+        "name": "Warp",
+        "github": "https://github.com/warpdotdev/warp",
+        "stars": 66393,
+        "pushedAt": "2026-12-22T01:05:50Z",
+        "c20": 29,
+        "c100": 5
+      }
+    ]
   }
 ]
