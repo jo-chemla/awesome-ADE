@@ -1,0 +1,27 @@
+---
+key: goose
+name: "goose"
+category: "Agent workspace"
+website: "https://goose-docs.ai"
+github: "https://github.com/aaif-goose/goose"
+license: "Apache-2.0, open source"
+platform:
+  windows: full
+  linux: full
+  macos: full
+  android: none
+  ios: none
+pfNote: "Native desktop app and CLI for macOS, Linux and Windows. The earlier mobile tunnel for the iOS app has been retired and the experimental Android project (goose Mobile) is archived"
+parallel: "Multiple sessions, with subagents for delegated work; runs its own agent on any LLM or wraps Claude Code, Codex, Amp, Cursor Agent and Pi through ACP providers on their existing subscriptions"
+isolation: "Not git-worktree-per-task; the Desktop directory switcher can point a session at an existing git worktree"
+locality: "Local desktop app and CLI"
+remote: "Experimental only: a Telegram gateway, and peer-to-peer 'roaming agents' that need a build from source"
+mobileCtl: "No — mobile access via tunnel was removed from current Desktop builds"
+---
+
+A general-purpose agent (coding, research, automation) from the Agentic AI
+Foundation at the Linux Foundation, originally by Block. It is primarily its
+own MCP-extension-centric agent; the ACP providers replace the deprecated
+direct CLI providers (`claude-code`, `codex`, `gemini-cli`) and pass goose
+extensions through to the wrapped agent as MCP servers. `goose acp` also lets
+other apps use goose itself as the agent backend.
