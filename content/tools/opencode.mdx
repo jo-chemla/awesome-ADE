@@ -12,7 +12,7 @@ platform:
   android: full
   ios: full
 pfNote: "Desktop app for macOS (Intel + Apple Silicon), Windows (x64/arm64) and Linux (deb/rpm/AppImage); the TUI, IDE extensions and web UI cover the rest. Official mobile app on the App Store (iPhone) and Google Play (Android)"
-parallel: "Multiple sessions per project; primary agents (build, plan) delegate to subagents (general, explore, custom)"
+parallel: "Multiple sessions per project; primary agents (build, plan) delegate to subagents (general, explore, custom); runs its own agent or wraps the Claude Code CLI via the Claude Agent provider"
 isolation: "Desktop app can start a new session in the main checkout, an existing worktree, or a freshly created git worktree + branch"
 locality: "Local, with a headless server mode"
 remote: "opencode serve / opencode web expose the server over the network (hostname, mDNS discovery, basic auth); attach a TUI to a remote server"
@@ -22,4 +22,4 @@ androidThreads:
   "First-class mobile shell for the web app": "https://github.com/anomalyco/opencode/issues/59069"
 ---
 
-OpenCode is the open-source coding agent itself (not a wrapper around other CLIs), with a TUI, IDE extensions, a web UI and a desktop app. It works with 75+ model providers, and as of 2026-10-29 again supports Claude subscriptions, with the OpenCode team stating it has Anthropic's permission ([PR #58782](https://github.com/anomalyco/opencode/pull/58782)).
+OpenCode is primarily the open-source coding agent itself, with a TUI, IDE extensions, a web UI and a desktop app. It can also wrap one external CLI: the "Claude Agent" provider runs the Claude Code CLI on your machine using your `claude auth login` session ([docs](https://opencode.ai/docs/providers/)); no equivalent is documented for Codex or other agent CLIs. It works with 75+ model providers, and as of 2026-10-29 again supports Claude subscriptions, with the OpenCode team stating it has Anthropic's permission ([PR #58782](https://github.com/anomalyco/opencode/pull/58782)).

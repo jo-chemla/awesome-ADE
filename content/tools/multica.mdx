@@ -1,0 +1,39 @@
+---
+key: multica
+name: "Multica"
+category: "Agent workspace"
+website: "https://multica.ai"
+github: "https://github.com/multica-ai/multica"
+license: "Multica License (Apache-2.0 + hosting/branding conditions), source-available"
+platform:
+  windows: full
+  linux: full
+  macos: full
+  android: none
+  ios: beta
+pfNote: "Electron desktop app for macOS, Windows (x64/arm64, on winget as Multica.MulticaDesktop) and Linux (deb/rpm/AppImage), plus a web app; the iPhone/iPad app builds from source, not yet on the App Store"
+parallel: "Agents are assigned issues on a shared board and work them concurrently; drives 31 installed agent CLIs (Claude Code, Codex, OpenCode, Cursor Agent, Copilot CLI, Pi, Amp, Droid, more), different agents can use different CLIs"
+isolation: "Not explicitly documented as git-worktree-based"
+locality: "Both — agents always run on your own machines via a local daemon; the board lives on Multica Cloud (free tier) or on a fully self-hosted server (Docker Compose or Helm: Postgres + Go backend + web app)"
+remote: "Connect any number of computers as runtimes with the CLI daemon; all are driven from the same web/desktop workspace"
+mobileCtl: "iPhone/iPad app (build from source) shows the same workspace; no Android app, the web app works from a phone browser"
+androidThreads:
+  "Android support for Multica Mobile": "https://github.com/multica-ai/multica/issues/3864"
+  "Add Android Build and Release": "https://github.com/multica-ai/multica/issues/3412"
+  "PR: Add Android MVP support": "https://github.com/multica-ai/multica/pull/9100"
+---
+
+**Self-hosting:** the whole stack can run on your own machine or server with no
+Multica Cloud account. `make selfhost` (or the install script with
+`--with-server`) starts Postgres, the Go backend and the web app in Docker,
+bound to localhost; point Desktop at it with `~/.multica/desktop.json`
+(`"apiUrl"`). Free for use inside your organisation; set `DO_NOT_TRACK=1` to
+turn off the anonymous daily telemetry snapshot. See the
+[self-hosting guide](https://github.com/multica-ai/multica/blob/main/SELF_HOSTING.md).
+
+A team issue board for agents rather than a per-developer worktree multiplexer:
+agents pick up issues, report progress or blockers and hand work back for review.
+It ships no model or agent of its own. The licence is the Apache-2.0 text plus
+conditions: personal and internal use (including self-hosting) is free, offering
+it as a hosted service to third parties or removing the branding needs a
+commercial licence.
