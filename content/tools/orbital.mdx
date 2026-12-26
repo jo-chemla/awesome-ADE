@@ -1,0 +1,25 @@
+---
+key: orbital
+name: "Orbital"
+category: "Agent workspace"
+website: "https://orbital.top"
+github: "https://github.com/zqiren/Orbital"
+license: "GPL-3.0, open source"
+platform:
+  windows: full
+  linux: none
+  macos: full
+  android: unknown
+  ios: unknown
+pfNote: "Desktop app for Windows 10/11 (installer not code-signed yet) and macOS 13+ on Apple Silicon (signed and notarized); no Linux build, Linux sandboxing is planned. Phones use a browser view, not a native app"
+parallel: "Runs the CLI agents already installed and signed in (Claude Code, Codex, Cursor, Antigravity, Kimi Code, MiniMax Code, Pi, more) plus its own agent; switch agent mid-conversation, agents hand tasks to each other, and a Workbench routes any task to a project and agent"
+isolation: "Not git-worktree-based; OS-level sandbox instead (separate low-privilege Windows account, macOS Seatbelt)"
+locality: "Local: everything runs on your machine, project memory is plain files in the project folder"
+remote: "Phone access over the LAN via QR code, or through an optional self-deployed cloud relay that proxies approvals and events, not files"
+mobileCtl: "Mobile browser view: project dashboard, chat, approve agent actions, browse and upload files; push notifications through the optional relay"
+---
+
+Built around keeping project context portable between agents: after each round of
+work it updates plain files in the project folder (`PROJECT_STATE.md`,
+`DECISIONS.md`, `LESSONS.md`, full session logs), so the next agent picks up with
+a recap. Also runs scheduled and file-watch triggered tasks.

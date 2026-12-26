@@ -1,0 +1,25 @@
+---
+key: codealta
+name: "CodeAlta"
+category: "Agent workspace"
+website: "https://codealta.io"
+github: "https://github.com/CodeAlta/CodeAlta"
+license: "BSD-2-Clause, open source"
+platform:
+  windows: full
+  linux: full
+  macos: full
+  android: unknown
+  ios: unknown
+pfNote: "Desktop app, terminal UI and CLI for Windows, macOS and Linux, plus a headless Node and a Server for fleets; phones use a mobile web plugin rather than a native app"
+parallel: "Parent and child sessions side by side in panes; its own agent loop drives API models or wraps Claude Code, Codex, Copilot, Mistral Vibe and ACP agents (Antigravity) on their subscriptions; workflows hand steps to sub-agents"
+isolation: "Git worktree and branch per session, movable between worktrees; optional OS container sandbox (Microsoft MXC) per session, provider or project"
+locality: "Local, or distributed across your own machines (Fleet); no hosted cloud of its own"
+remote: "Pair two Desktops directly from a link, add machines over SSH (CodeAlta Node), or reach them through a self-hosted CodeAlta Server; sessions can move between machines mid-task"
+mobileCtl: "Mobile web view to follow, search, answer, steer and start sessions and answer permission requests, over your own Tailscale tailnet or a Microsoft Dev Tunnel"
+---
+
+A .NET agentic development environment by Alexandre Mutel. Beyond sessions it
+covers automations (schedules, issue/PR events, webhooks), local model servers
+on your fleet (llama.cpp), secrets from your own vaults, and a built-in browser
+for agents.
