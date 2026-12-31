@@ -1,6 +1,8 @@
+import { parseAsStringLiteral, useQueryState } from "nuqs"
 import dailyStats from "../stats/daily.json"
 import { DataTable } from "@/components/data-table"
 import { GitHubLink } from "@/components/github-link"
+import { SandboxFreeTiers } from "@/components/sandbox-free-tiers"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { columns } from "@/components/columns"
 import { STATIC_TOOLS } from "@/lib/load-tools"
@@ -38,19 +40,51 @@ const data: Tool[] = STATIC_TOOLS.map((tool) => {
   }
 })
 
+const PAGES = ["tools", "sandboxes"] as const
+const PAGE_LABELS: Record<(typeof PAGES)[number], string> = {
+  tools: "ADE comparison",
+  sandboxes: "Free sandbox tiers",
+}
+
 export default function App() {
+  // The site is one static file, so the second page is a query parameter.
+  const [page, setPage] = useQueryState(
+    "page",
+    parseAsStringLiteral(PAGES).withDefault("tools"),
+  )
+
   return (
     <div className="mx-auto max-w-[2000px] space-y-4 p-6">
       <div>
         <div className="flex items-start justify-between gap-4">
           <h1 className="text-lg font-bold sm:text-xl">
-            Agentic Dev Environments — feature &amp; activity comparison
+            {page === "tools"
+              ? "Agentic Dev Environments — feature & activity comparison"
+              : "Free cloud sandboxes for running an ADE remotely"}
           </h1>
           <div className="flex shrink-0 items-center gap-1">
             <GitHubLink href={REPO_URL} />
             <ThemeToggle />
           </div>
         </div>
+        <nav className="mt-2 flex gap-1 text-sm" aria-label="Pages">
+          {PAGES.map((key) => (
+            <button
+              key={key}
+              type="button"
+              onClick={() => void setPage(key)}
+              aria-current={page === key ? "page" : undefined}
+              className={
+                page === key
+                  ? "rounded-md bg-secondary px-2.5 py-1 font-medium text-secondary-foreground"
+                  : "rounded-md px-2.5 py-1 text-muted-foreground hover:bg-muted hover:text-foreground"
+              }
+            >
+              {PAGE_LABELS[key]}
+            </button>
+          ))}
+        </nav>
+        {page === "tools" && (
         <p className="mt-1 max-w-[75ch] text-sm text-muted-foreground">
           Stars and contributor counts are refreshed daily from the GitHub API
           <span className="hidden sm:inline">
@@ -72,9 +106,10 @@ export default function App() {
             Contribute or correct an entry →
           </a>
         </p>
+        )}
       </div>
 
-      <DataTable columns={columns} data={data} />
+      {page === "tools" ? <DataTable columns={columns} data={data} /> : <SandboxFreeTiers />}
     </div>
   )
 }

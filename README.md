@@ -9,6 +9,7 @@ A comparison of agentic development environments. The daily section is an **acti
 Great resources:
 - [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators)
 - [Picrew/awesome-agent-harness](https://github.com/Picrew/awesome-agent-harness)
+- [Free cloud sandboxes for running an ADE remotely](#free-cloud-sandboxes-for-running-an-ade-remotely), with a link to the Sandbox bench benchmark
 
 ## GitHub activity leaderboard
 
@@ -93,9 +94,49 @@ The feature matrix is static and maintained through the individual files in [`co
 
 </details>
 
+## Free cloud sandboxes for running an ADE remotely
+
+> For speed, reliability and price per task, see **[Sandbox bench](https://aisandboxbench.com/)**, an independent benchmark of these providers ([source](https://github.com/opencoredev/sandbox-bench)). This section covers only what it leaves out: what you can run without paying.
+
+An ADE can run on a remote machine and be driven from a laptop or phone. The tables list what each cloud sandbox provider gives away, read from the provider's own pricing page on 2026-12-31. Offers change often, so follow the source link before relying on a number. Hours are worked out from list prices. The same data is on the [live site](https://jo-chemla.github.io/awesome-ADE/?page=sandboxes), with a column for what happens to the disk between sessions, and lives in [`content/sandboxes.json`](./content/sandboxes.json).
+
+### Renews every month
+
+| Provider | Free offer | Card needed | Machine | How long it lasts | Notes |
+|---|---|---|---|---|---|
+| [Freestyle](https://www.freestyle.sh/) ([source](https://www.freestyle.sh/docs/vms/pricing-and-limits)) | 200 vCPU-hours, 400 GiB-hours of memory and 50 GB of transfer every month | No | Up to 4 vCPU / 8 GiB / 32 GB disk | About 50 h a month at 4 vCPU / 8 GiB, 100 h at 2 vCPU / 4 GiB | Hard stop when the allowance runs out. Pauses on idle and resumes on traffic. HTTPS name and SSH included. [T3 Code setup guide](https://www.freestyle.sh/docs/guides/run-t3-code-in-a-sandbox). |
+| [instabox](https://instabox.sh/) ([source](https://instabox.sh/pricing)) | One machine, free | On file, not charged | 4 vCPU / 8 GiB / 20 GiB disk | Sessions of 2 to 8 hours, then a cooldown | An open client connection counts as use and keeps the machine awake. HTTPS ports and SSH included. [T3 Code setup guide](https://github.com/InsForge/instaADE). |
+| [Modal](https://modal.com/) ([source](https://modal.com/pricing)) | $30 of credit every month | No | Any size | About 63 h a month of a 4 vCPU / 8 GiB sandbox | Built for short jobs, not a long-lived machine. An open tunnel connection counts as activity. |
+| [Upstash Box](https://upstash.com/docs/box/overall/how-it-works) ([source](https://upstash.com/pricing/box)) | 5 hours of active CPU time every month, storage free | Not stated | 2 vCPU / 4 GB / 10 GB disk | Counts CPU actually used, not time the box is open | Always-on boxes need a paid plan ($8 a month). A paused box wakes on a request to its public address and reruns its init command. [T3 Code setup guide](https://upstash.com/docs/box/guides/t3-code-setup). |
+| [Archil](https://archil.com/) ([source](https://archil.com/pricing)) | 1 vCPU-hour and 2 GiB-hours every month | No | 1 vCPU / 2 GiB | 1 hour a month, in 30-minute sessions | Too small for a development machine. Outbound traffic is limited to an allowlist. |
+
+### One-time credit
+
+| Provider | Free offer | Card needed | Machine | How long it lasts | Notes |
+|---|---|---|---|---|---|
+| [Daytona](https://www.daytona.io/) ([source](https://www.daytona.io/pricing)) | $200: $100 on verifying an email, $100 on adding a card | For the second $100 | Up to 4 vCPU / 8 GiB | About 600 h at 4 vCPU / 8 GiB | Sessions last 24 hours at most. |
+| [E2B](https://e2b.dev/) ([source](https://e2b.dev/pricing)) | $100 of usage credit | No (some accounts are asked for a $5 card payment) | Up to 8 vCPU / 8 GiB | About 300 h at 4 vCPU / 8 GiB | A session runs for 1 hour at most on the free plan; pausing and resuming restarts the hour. |
+| [Luxor (formerly Tenki)](https://luxor.ai/) ([source](https://luxor.ai/docs/account/free-credits)) | $100 of credit on adding a payment method | Yes; prepaid cards do not qualify | Not stated | About 300 h at 4 vCPU / 8 GiB | Sessions default to 30 minutes and extend to 24 hours. |
+| [Microsandbox](https://microsandbox.dev/) ([source](https://microsandbox.dev/pricing)) | $10 of credit | Not stated | 2 vCPU / 1 GiB | 1-hour sessions | Also open source under Apache 2.0, free to run on your own machine. |
+| [Agent 37](https://www.agent37.com/) ([source](https://www.agent37.com/pricing)) | $5 of credit | Yes | Any size | About 390 h at 4 vCPU / 8 GB | The cheapest listed rate: $0.013 an hour for 4 vCPU / 8 GB. A silent WebSocket does not keep it awake. |
+| [boxd](https://boxd.sh/) ([source](https://boxd.sh/pricing/)) | €5 of credit, €25 more on adding a payment method | No, for the first €5 | 2 vCPU / 8 GiB / 100 GiB disk, up to 2 machines | About 160 h at the typical rate of €0.03 an hour, 28 h at the capped rate | HTTPS name with WebSocket support and SSH included. |
+| [Tesser](https://tesser.sh/) ([source](https://tesser.sh/pricing)) | $5 of credit | No | Up to 2 vCPU / 8 GB | About 62 h at 2 vCPU / 8 GB | No public address on the free plan, so a hosted server is reachable over SSH only. |
+| [Buddy](https://buddy.works/) ([source](https://buddy.works/pricing)) | $5 of credit in a 14-day trial | Yes | Not stated | About 29 h at 4 vCPU / 8 GB, within the 14 days | After the trial the plan is €99 a month. |
+
+### Trial only, or no free tier
+
+| Provider | Free offer | Card needed | Machine | How long it lasts | Notes |
+|---|---|---|---|---|---|
+| [Superserve](https://superserve.ai/) ([source](https://superserve.ai/pricing)) | A short trial of one sandbox, size not stated | No, for the trial | Not stated | Not stated | Paid plans start at $20 a month, including $20 of usage. |
+| [Maritime](https://maritime.sh/) ([source](https://maritime.sh/pricing)) | 7-day trial with up to $20 of usage | Yes | Not stated | 7 days | Then $20 a month. |
+| [boat.dev](https://boat.dev/) ([source](https://boat.dev/)) | 7-day trial with 25 hours | Yes | 4 vCPU / 8 GB | 25 h | Then $20 a month. |
+| [Beam](https://www.beam.cloud/) ([source](https://www.beam.cloud/pricing)) | None | — | — | — | Plans start at $20 a month, including $20 of usage. |
+| [Baseten](https://www.baseten.co/) ([source](https://docs.baseten.co/organization/billing)) | Starting credits for new workspaces, amount not stated | Not stated | Not stated | Not stated | Its docs say there is no free tier or permanent free plan. |
+
 ## How the data works
 
 - **Static feature fields** — name, website/repo links, license, platform support, and feature descriptions — live in `content/tools/`, one `.mdx` file per tool.
+- **Free sandbox tiers** live in `content/sandboxes.json`, one entry per provider, and are edited by hand.
 - **Daily activity fields** — GitHub stars, contributors ≥20 commits, contributors ≥100 commits, and last-push date — are fetched by the scheduled GitHub Action and stored in `stats/daily.json` and `stats/stats-history.json`.
 - Tools without a public GitHub repository are excluded from the leaderboard and activity JSON.
 - **Social preview image** — the daily job screenshots the stars chart and replaces `stars-chart.png` on the [`og-image` release](https://github.com/jo-chemla/awesome-ADE/releases/tag/og-image). Deploy copies that file into the site as its `og:image`.
