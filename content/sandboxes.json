@@ -15,8 +15,8 @@
       "card": "No",
       "machine": "Up to 4 vCPU / 8 GiB / 32 GB disk",
       "runtime": "About 50 h a month at 4 vCPU / 8 GiB, 100 h at 2 vCPU / 4 GiB",
-      "persistence": "Docs say Free keeps the disk; the pricing page says persistent VMs need a paid plan",
-      "notes": "Hard stop when the allowance runs out. Pauses on idle and resumes on traffic. HTTPS name and SSH included.",
+      "persistence": "Yes. Tested on Free on 2026-12-31: disk and running processes survive a pause. Deleted after 30 days continuously paused.",
+      "notes": "Hard stop when the allowance runs out. Tested: pauses after the idle time set on the VM and wakes on a request in about 2 s, but an open T3 Code connection keeps it awake. HTTPS name and SSH included.",
       "guide": "https://www.freestyle.sh/docs/guides/run-t3-code-in-a-sandbox"
     },
     {
