@@ -35,14 +35,38 @@
     {
       "name": "Gaara",
       "url": "https://gaara.sh/",
-      "source": "https://docs.gaara.sh/plans/",
+      "source": "https://docs.gaara.sh/auto-stop/",
       "kind": "recurring",
       "offer": "Two machines, 5 running hours a day in total",
       "card": "On file, not charged",
       "machine": "2 vCPU / 4 GB / 20 GB disk each",
       "runtime": "About 150 h a month, 5 h a day, reset at 00:00 UTC",
-      "persistence": "A pause keeps files, memory and programs, but a machine that keeps its files is deleted 7 days after it was created",
+      "persistence": "A pause keeps files, memory and programs. No machine lives forever: one made in the dashboard or CLI can be extended up to 30 days from creation, one made through the API or MCP is deleted after 7 days. A snapshot (5 on Free) recreates the disk on a new machine.",
       "notes": "Hard stop when the day's hours run out. Pauses after 5 idle minutes, and idle means low processor use, so a server that only waits for visitors does not keep it awake. A secret link wakes it; a fully public port needs one past payment. Prepaid cards are refused."
+    },
+    {
+      "name": "GitHub Codespaces",
+      "url": "https://github.com/features/codespaces",
+      "source": "https://docs.github.com/en/billing/concepts/product-billing/github-codespaces",
+      "kind": "recurring",
+      "offer": "120 core-hours and 15 GB-months of storage every month",
+      "card": "No",
+      "machine": "2 cores on the free quota's usual machine; larger ones use the hours faster",
+      "runtime": "About 60 h a month on a 2-core machine",
+      "persistence": "Disk kept while stopped; deleted after 30 days stopped and unused",
+      "notes": "Usage is blocked at the quota when no payment method is on file. Stops after 30 idle minutes by default (5 to 240). Nothing found that wakes it on a request, so it has to be started by hand."
+    },
+    {
+      "name": "Uno",
+      "url": "https://uno.place/",
+      "source": "https://uno.place/pricing/",
+      "kind": "recurring",
+      "offer": "50 cloud hours every month, up to 10 Instant VMs",
+      "card": "Not stated",
+      "machine": "Not stated for Free",
+      "runtime": "50 h a month",
+      "persistence": "No. Persistent VMs start at the $5 a month plan",
+      "notes": "No overage on Free: at the limit you are asked to upgrade. Without a kept disk it does not suit a long-lived ADE server."
     },
     {
       "name": "Modal",
@@ -83,8 +107,8 @@
     },
     {
       "name": "Daytona",
-      "url": "https://www.daytona.io/",
-      "source": "https://www.daytona.io/pricing",
+      "url": "https://www.daytona.com/",
+      "source": "https://www.daytona.com/pricing",
       "kind": "one-time",
       "offer": "$200: $100 on verifying an email, $100 on adding a card",
       "card": "For the second $100",
