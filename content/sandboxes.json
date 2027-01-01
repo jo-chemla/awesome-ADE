@@ -33,6 +33,18 @@
       "guide": "https://github.com/InsForge/instaADE"
     },
     {
+      "name": "Gaara",
+      "url": "https://gaara.sh/",
+      "source": "https://docs.gaara.sh/plans/",
+      "kind": "recurring",
+      "offer": "Two machines, 5 running hours a day in total",
+      "card": "On file, not charged",
+      "machine": "2 vCPU / 4 GB / 20 GB disk each",
+      "runtime": "About 150 h a month, 5 h a day, reset at 00:00 UTC",
+      "persistence": "A pause keeps files, memory and programs, but a machine that keeps its files is deleted 7 days after it was created",
+      "notes": "Hard stop when the day's hours run out. Pauses after 5 idle minutes, and idle means low processor use, so a server that only waits for visitors does not keep it awake. A secret link wakes it; a fully public port needs one past payment. Prepaid cards are refused."
+    },
+    {
       "name": "Modal",
       "url": "https://modal.com/",
       "source": "https://modal.com/pricing",
