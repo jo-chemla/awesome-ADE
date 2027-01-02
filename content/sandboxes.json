@@ -106,6 +106,42 @@
       "notes": "Too small for a development machine. Outbound traffic is limited to an allowlist."
     },
     {
+      "name": "Oracle Cloud Always Free",
+      "url": "https://www.oracle.com/cloud/free/",
+      "source": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
+      "kind": "recurring",
+      "offer": "1,500 OCPU-hours and 9,000 GB-hours of Arm compute every month, plus 200 GB of block storage",
+      "card": "On file, not charged",
+      "machine": "2 OCPU / 12 GB (Ampere A1, Arm)",
+      "runtime": "Always on",
+      "persistence": "Disk kept. An instance may be reclaimed when its CPU, network and memory all stay under 20% for 7 days",
+      "notes": "A classic VM, not a sandbox: no idle pause to manage and no hourly cap. Home region only, and creating the VM often fails with \"Out of host capacity\" for days. Needs an Arm build of the ADE. Checked 2027-01-02."
+    },
+    {
+      "name": "Lightning AI Studio",
+      "url": "https://lightning.ai/",
+      "source": "https://lightning.ai/pricing",
+      "kind": "recurring",
+      "offer": "One free CPU Studio at a time",
+      "card": "No (phone number required)",
+      "machine": "4 CPU / 16 GB",
+      "runtime": "Runs around the clock, but must be restarted every 4 hours",
+      "persistence": "Yes, persistent storage is included on Free",
+      "notes": "The 4-hour restart stops the server each time. Whether SSH and public ports work on Free was not confirmed, and the terms were not checked for long-running servers. Checked 2027-01-02."
+    },
+    {
+      "name": "Northflank",
+      "url": "https://northflank.com/",
+      "source": "https://northflank.com/pricing",
+      "kind": "recurring",
+      "offer": "Up to $20 of resources every month, across 2 services, 2 jobs and 1 database",
+      "card": "On file, not charged",
+      "machine": "4 vCPU / 8 GB is the smallest 8 GB plan; whether Free can pick it was not confirmed",
+      "runtime": "About 150 h a month at 4 vCPU / 8 GB",
+      "persistence": "Volumes included; always on, no sleeping",
+      "notes": "A container service with a public HTTPS address, not a VM. The page does not say whether use past $20 is blocked or billed. Checked 2027-01-02."
+    },
+    {
       "name": "Daytona",
       "url": "https://www.daytona.com/",
       "source": "https://www.daytona.com/pricing",
@@ -202,6 +238,126 @@
       "notes": "After the trial the plan is €99 a month."
     },
     {
+      "name": "Hopx",
+      "url": "https://hopx.ai/",
+      "source": "https://hopx.ai/pricing",
+      "kind": "one-time",
+      "offer": "$200 of credit",
+      "card": "No",
+      "machine": "Not stated for the free plan; docs give up to 64 cores / 64 GB depending on plan",
+      "runtime": "About 870 h at 2 vCPU / 8 GB",
+      "persistence": "Pause keeps full state; a sandbox with a timeout is destroyed when it expires, so set none",
+      "notes": "Public address on any port. What happens at zero balance and the free plan's size cap are not stated. Checked 2027-01-02."
+    },
+    {
+      "name": "Blaxel",
+      "url": "https://blaxel.ai/",
+      "source": "https://blaxel.ai/pricing",
+      "kind": "one-time",
+      "offer": "Up to $200 of credit",
+      "card": "Not stated",
+      "machine": "Not stated for the free tier",
+      "runtime": "About 600 active hours at 8 GB; standby is free apart from storage",
+      "persistence": "Standby keeps files and running processes",
+      "notes": "Goes to standby about 15 s after the last connection and wakes on a request in under 25 ms. An open WebSocket with data flowing keeps it active. Checked 2027-01-02."
+    },
+    {
+      "name": "Google Cloud free trial",
+      "url": "https://cloud.google.com/free",
+      "source": "https://docs.cloud.google.com/free/docs/free-cloud-features",
+      "kind": "one-time",
+      "offer": "$300 of credit over 90 days",
+      "card": "On file, not charged",
+      "machine": "Any CPU machine",
+      "runtime": "Up to 90 days",
+      "persistence": "Resources stop at the end of the trial and are deleted 30 days later unless you upgrade",
+      "notes": "Hard stop, no automatic billing. The always-free e2-micro is too small for an ADE. Checked 2027-01-02."
+    },
+    {
+      "name": "AWS Free plan",
+      "url": "https://aws.amazon.com/free/",
+      "source": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-free-tier-usage.html",
+      "kind": "one-time",
+      "offer": "$100 of credit at sign-up plus up to $100 earned, for 6 months",
+      "card": "Not stated",
+      "machine": "m7i-flex.large (2 vCPU / 8 GiB)",
+      "runtime": "About 6 to 12 weeks always on at 2 vCPU / 8 GiB, from third-party prices",
+      "persistence": "The account closes when the credit or the 6 months end; content is kept 90 days",
+      "notes": "Hard stop, no charges on the Free plan. Checked 2027-01-02."
+    },
+    {
+      "name": "Microsoft Azure free account",
+      "url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
+      "source": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
+      "kind": "one-time",
+      "offer": "$200 of credit for 30 days",
+      "card": "On file, not charged",
+      "machine": "Not stated",
+      "runtime": "Up to 30 days",
+      "persistence": "Account and services are disabled when the credit ends",
+      "notes": "No billing unless you move to pay-as-you-go. Students get $100 a year with no card through Azure for Students. Checked 2027-01-02."
+    },
+    {
+      "name": "Oracle Cloud free trial",
+      "url": "https://www.oracle.com/cloud/free/",
+      "source": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm",
+      "kind": "one-time",
+      "offer": "$300 of credit for up to 30 days",
+      "card": "On file, not charged",
+      "machine": "Any eligible shape",
+      "runtime": "Up to 30 days",
+      "persistence": "Paid resources are reclaimed at the end unless you upgrade",
+      "notes": "No automatic billing. Shrink the VM to the Always Free size before the trial ends to keep it. Checked 2027-01-02."
+    },
+    {
+      "name": "Civo",
+      "url": "https://www.civo.com/",
+      "source": "https://www.civo.com/pricing",
+      "kind": "one-time",
+      "offer": "$250 of credit for the first month",
+      "card": "Not stated",
+      "machine": "4 vCPU / 8 GB (Standard Large)",
+      "runtime": "About 1 month always on",
+      "persistence": "Not stated",
+      "notes": "What happens when the credit ends is not stated. Checked 2027-01-02."
+    },
+    {
+      "name": "OVHcloud Public Cloud",
+      "url": "https://www.ovhcloud.com/en/public-cloud/",
+      "source": "https://www.ovhcloud.com/en/public-cloud/",
+      "kind": "one-time",
+      "offer": "$200 of credit, valid 1 month, first project only",
+      "card": "Yes",
+      "machine": "Not stated",
+      "runtime": "Up to 1 month",
+      "persistence": "Not stated",
+      "notes": "Billing after the credit is not stated. Checked 2027-01-02."
+    },
+    {
+      "name": "Akamai Cloud (Linode)",
+      "url": "https://www.akamai.com/cloud",
+      "source": "https://www.akamai.com/lp/free-credit-100",
+      "kind": "one-time",
+      "offer": "$100 of credit",
+      "card": "On file, not charged",
+      "machine": "Not stated",
+      "runtime": "Not stated",
+      "persistence": "Not stated",
+      "notes": "Standard rates apply to use beyond the credit. Checked 2027-01-02."
+    },
+    {
+      "name": "Kamatera",
+      "url": "https://www.kamatera.com/",
+      "source": "https://www.kamatera.com/free-trial/",
+      "kind": "one-time",
+      "offer": "30-day trial of one server worth up to $100",
+      "card": "Yes",
+      "machine": "Any configuration worth up to $100",
+      "runtime": "About 30 days",
+      "persistence": "Not stated",
+      "notes": "Billing after the trial is not stated. Checked 2027-01-02."
+    },
+    {
       "name": "Superserve",
       "url": "https://superserve.ai/",
       "source": "https://superserve.ai/pricing",
@@ -260,6 +416,18 @@
       "runtime": "Not stated",
       "persistence": "Idle sandboxes move to standby and may expire",
       "notes": "Its docs say there is no free tier or permanent free plan."
+    },
+    {
+      "name": "exe.dev",
+      "url": "https://exe.dev/",
+      "source": "https://exe.dev/pricing",
+      "kind": "none",
+      "offer": "7-day trial of the Personal plan",
+      "card": "Not charged until the trial ends",
+      "machine": "4 vCPU / 8 GB is the $35 a month tier; the trial's size is not stated",
+      "runtime": "Up to 7 days",
+      "persistence": "Not stated",
+      "notes": "Reached over SSH. A subscription is needed after the trial. Checked 2027-01-02."
     }
   ]
 }
