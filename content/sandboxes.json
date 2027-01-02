@@ -142,6 +142,30 @@
       "notes": "A container service with a public HTTPS address, not a VM. The page does not say whether use past $20 is blocked or billed. Checked 2027-01-02."
     },
     {
+      "name": "Offbox",
+      "url": "https://offbox.sh/",
+      "source": "https://offbox.sh/pricing",
+      "kind": "recurring",
+      "offer": "$5 of usage every month",
+      "card": "No",
+      "machine": "Up to 2 vCPU / 8 GB, 3 machines at once",
+      "runtime": "About 62 h a month at 2 vCPU / 8 GB",
+      "persistence": "An idle machine sleeps with its programs in memory and wakes in about a second on the next command.",
+      "notes": "Billed by the second while awake, nothing while asleep. A share link opens a running port to anyone. SSH and waking on an incoming web request are not stated. Checked 2027-01-02."
+    },
+    {
+      "name": "Sailboxes (Sail Research)",
+      "url": "https://sailresearch.com/sailboxes",
+      "source": "https://sailresearch.com/pricing",
+      "kind": "recurring",
+      "offer": "$5 of credit every month once a payment method is attached",
+      "card": "Yes",
+      "machine": "Not stated per plan",
+      "runtime": "About 53 h a month at 2 vCPU / 8 GiB, before disk",
+      "persistence": "Memory and processes survive a pause. Unlimited runtime.",
+      "notes": "Public ports and SSH are not stated. Checked 2027-01-02."
+    },
+    {
       "name": "Daytona",
       "url": "https://www.daytona.com/",
       "source": "https://www.daytona.com/pricing",
@@ -247,7 +271,7 @@
       "machine": "Not stated for the free plan; docs give up to 64 cores / 64 GB depending on plan",
       "runtime": "About 870 h at 2 vCPU / 8 GB",
       "persistence": "Pause keeps full state; a sandbox with a timeout is destroyed when it expires, so set none",
-      "notes": "Public address on any port. What happens at zero balance and the free plan's size cap are not stated. Checked 2027-01-02."
+      "notes": "Public address on any port. What happens at zero balance and the free plan's size cap are not stated. Checked 2027-01-02. On 2027-01-02 the sign-up address (console.hopx.ai) did not resolve, so new accounts could not be created."
     },
     {
       "name": "Blaxel",
@@ -260,6 +284,78 @@
       "runtime": "About 600 active hours at 8 GB; standby is free apart from storage",
       "persistence": "Standby keeps files and running processes",
       "notes": "Goes to standby about 15 s after the last connection and wakes on a request in under 25 ms. An open WebSocket with data flowing keeps it active. Checked 2027-01-02."
+    },
+    {
+      "name": "Gravix Layer",
+      "url": "https://gravixlayer.ai/",
+      "source": "https://gravixlayer.ai/pricing",
+      "kind": "one-time",
+      "offer": "$250 of credit",
+      "card": "No",
+      "machine": "Not stated for the free credit",
+      "runtime": "About 1,500 h at 2 vCPU / 8 GB",
+      "persistence": "Not stated.",
+      "notes": "Private preview: sign-up is an early-access request. Session length, public address and SSH are not stated. Checked 2027-01-02."
+    },
+    {
+      "name": "Prized",
+      "url": "https://prized.dev/",
+      "source": "https://prized.dev/pricing.md",
+      "kind": "one-time",
+      "offer": "$30 of credit",
+      "card": "No",
+      "machine": "2 vCPU / 8 GB / 150 GB disk box",
+      "runtime": "About 440 awake hours at 2 vCPU / 8 GB, before storage",
+      "persistence": "Disk persists. A sleeping box costs less and wakes on an API call.",
+      "notes": "On free credit alone a box pauses after 30 minutes idle. HTTPS address with WebSockets, and SSH. Checked 2027-01-02."
+    },
+    {
+      "name": "Sendblue sandboxes",
+      "url": "https://docs.sendblue.com/sandboxes",
+      "source": "https://docs.sendblue.com/sandboxes",
+      "kind": "one-time",
+      "offer": "$100 of credit, once per mobile phone number",
+      "card": "No (mobile number required)",
+      "machine": "2 vCPU / 8 GiB / 16 GB disk, one at a time",
+      "runtime": "About 300 awake hours",
+      "persistence": "No. Sleeps after 10 minutes without API calls and wakes on a fresh filesystem.",
+      "notes": "Commands are capped at 120 s. Public address and SSH are not stated. Checked 2027-01-02."
+    },
+    {
+      "name": "InstaVM",
+      "url": "https://instavm.io/",
+      "source": "https://instavm.io/pricing",
+      "kind": "one-time",
+      "offer": "$50 of credit",
+      "card": "On file, not charged",
+      "machine": "Not stated for the free credit; 5 VMs at once",
+      "runtime": "About 217 h at 2 vCPU / 8 GB",
+      "persistence": "Volumes persist (10 GB included); VM state is destroyed when the session ends.",
+      "notes": "SSH and sharing of any running port. Session length is not stated. Checked 2027-01-02."
+    },
+    {
+      "name": "Runta",
+      "url": "https://runta.com/",
+      "source": "https://runta.com/pricing/",
+      "kind": "one-time",
+      "offer": "$50 trial balance",
+      "card": "No",
+      "machine": "Not stated per machine; 32 vCPU / 64 GiB in total",
+      "runtime": "About 217 h at 2 vCPU / 8 GB",
+      "persistence": "Automatic suspend and resume; a paused machine keeps memory and disk.",
+      "notes": "Public address and SSH are not stated. Checked 2027-01-02."
+    },
+    {
+      "name": "task.cloud",
+      "url": "https://task.cloud/",
+      "source": "https://task.cloud/pricing.html",
+      "kind": "one-time",
+      "offer": "20 hours of the default machine",
+      "card": "No",
+      "machine": "4 vCPU / 8 GB / 50 GB disk",
+      "runtime": "20 h",
+      "persistence": "Pauses after 5 idle minutes, keeping memory and disk; HTTP, SSH or an API call wakes it.",
+      "notes": "HTTPS address per port, and SSH. Then $0.03 per active hour. Checked 2027-01-02."
     },
     {
       "name": "Google Cloud free trial",
