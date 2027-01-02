@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T12:50:42Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T11:30:06Z",
   "tools": [
     {
       "key": "49agents",
@@ -15,8 +15,8 @@
       "key": "ade",
       "name": "ADE",
       "github": "https://github.com/arul28/ADE",
-      "stars": 154,
-      "pushedAt": "2027-01-01T12:45:12Z",
+      "stars": 156,
+      "pushedAt": "2027-01-02T11:28:26Z",
       "c20": 3,
       "c100": 1
     },
@@ -24,16 +24,16 @@
       "key": "agent-orchestrator",
       "name": "Orchestrator.inc (formerly Agent Orchestrator)",
       "github": "https://github.com/OrchestratorInc/agent-orchestrator",
-      "stars": 16384,
-      "pushedAt": "2027-01-01T12:49:20Z",
+      "stars": 16413,
+      "pushedAt": "2027-01-02T11:29:51Z",
       "c20": 37,
-      "c100": 14
+      "c100": 15
     },
     {
       "key": "aionui",
       "name": "AionUi",
       "github": "https://github.com/iOfficeAI/AionUi",
-      "stars": 35106,
+      "stars": 35108,
       "pushedAt": "2026-11-05T05:31:20Z",
       "c20": 24,
       "c100": 10
@@ -42,8 +42,8 @@
       "key": "bb",
       "name": "bb",
       "github": "https://github.com/get-bb/bb",
-      "stars": 7266,
-      "pushedAt": "2027-01-01T12:22:52Z",
+      "stars": 7309,
+      "pushedAt": "2027-01-02T04:18:46Z",
       "c20": 11,
       "c100": 6
     },
@@ -51,7 +51,7 @@
       "key": "claudecodeui",
       "name": "Claude Code UI (CloudCLI)",
       "github": "https://github.com/siteboon/claudecodeui",
-      "stars": 15190,
+      "stars": 15194,
       "pushedAt": "2026-12-30T18:55:34Z",
       "c20": 2,
       "c100": 2
@@ -60,7 +60,7 @@
       "key": "codealta",
       "name": "CodeAlta",
       "github": "https://github.com/CodeAlta/CodeAlta",
-      "stars": 433,
+      "stars": 437,
       "pushedAt": "2026-12-30T02:03:12Z",
       "c20": 5,
       "c100": 1
@@ -69,7 +69,7 @@
       "key": "emdash",
       "name": "Emdash",
       "github": "https://github.com/generalaction/emdash",
-      "stars": 6428,
+      "stars": 6432,
       "pushedAt": "2026-12-31T03:40:21Z",
       "c20": 21,
       "c100": 6
@@ -78,8 +78,8 @@
       "key": "goose",
       "name": "goose",
       "github": "https://github.com/aaif-goose/goose",
-      "stars": 58440,
-      "pushedAt": "2026-12-31T20:32:56Z",
+      "stars": 58465,
+      "pushedAt": "2027-01-01T17:44:36Z",
       "c20": 45,
       "c100": 14
     },
@@ -87,8 +87,8 @@
       "key": "happy",
       "name": "Happy",
       "github": "https://github.com/slopus/happy",
-      "stars": 25253,
-      "pushedAt": "2027-01-01T10:01:15Z",
+      "stars": 25272,
+      "pushedAt": "2027-01-02T11:25:57Z",
       "c20": 9,
       "c100": 5
     },
@@ -96,8 +96,8 @@
       "key": "herdr-app",
       "name": "Herdr app",
       "github": "https://github.com/herdrdev/herdr-app",
-      "stars": 4506,
-      "pushedAt": "2026-12-31T15:11:59Z",
+      "stars": 4524,
+      "pushedAt": "2027-01-01T22:41:35Z",
       "c20": 1,
       "c100": 1
     },
@@ -105,8 +105,8 @@
       "key": "herdr-gpui",
       "name": "Herdr UI (herdr-gpui)",
       "github": "https://github.com/penso/herdr-gpui",
-      "stars": 2518,
-      "pushedAt": "2027-01-01T10:17:52Z",
+      "stars": 2524,
+      "pushedAt": "2027-01-02T09:17:53Z",
       "c20": 13,
       "c100": 2
     },
@@ -114,8 +114,8 @@
       "key": "hermes",
       "name": "Hermes Desktop",
       "github": "https://github.com/NousResearch/hermes-agent",
-      "stars": 278671,
-      "pushedAt": "2027-01-01T10:38:04Z",
+      "stars": 278930,
+      "pushedAt": "2027-01-02T11:24:29Z",
       "c20": 182,
       "c100": 41
     },
@@ -124,7 +124,7 @@
       "name": "Jean",
       "github": "https://github.com/coollabsio/jean",
       "stars": 1498,
-      "pushedAt": "2026-12-31T18:54:31Z",
+      "pushedAt": "2027-01-02T10:07:47Z",
       "c20": 3,
       "c100": 1
     },
@@ -133,7 +133,7 @@
       "name": "MonoCode",
       "github": "https://github.com/hardbeat920/monocode",
       "stars": 4610,
-      "pushedAt": "2026-12-30T14:06:27Z",
+      "pushedAt": "2027-01-02T11:00:15Z",
       "c20": 5,
       "c100": 1
     },
@@ -141,8 +141,8 @@
       "key": "multica",
       "name": "Multica",
       "github": "https://github.com/multica-ai/multica",
-      "stars": 62635,
-      "pushedAt": "2027-01-01T08:32:19Z",
+      "stars": 62691,
+      "pushedAt": "2027-01-02T11:21:42Z",
       "c20": 21,
       "c100": 8
     },
@@ -151,7 +151,7 @@
       "name": "Xum (formerly Mux)",
       "github": "https://github.com/coder/xum",
       "stars": 2096,
-      "pushedAt": "2027-01-01T12:42:09Z",
+      "pushedAt": "2027-01-02T08:41:14Z",
       "c20": 10,
       "c100": 5
     },
@@ -159,8 +159,8 @@
       "key": "openchamber",
       "name": "OpenChamber",
       "github": "https://github.com/openchamber/openchamber",
-      "stars": 14197,
-      "pushedAt": "2027-01-01T12:42:26Z",
+      "stars": 14220,
+      "pushedAt": "2027-01-02T11:28:31Z",
       "c20": 31,
       "c100": 8
     },
@@ -168,8 +168,8 @@
       "key": "opencode",
       "name": "OpenCode",
       "github": "https://github.com/anomalyco/opencode",
-      "stars": 238495,
-      "pushedAt": "2027-01-01T12:45:23Z",
+      "stars": 238838,
+      "pushedAt": "2027-01-02T11:22:49Z",
       "c20": 44,
       "c100": 26
     },
@@ -186,17 +186,17 @@
       "key": "orca",
       "name": "Orca",
       "github": "https://github.com/stablyai/orca",
-      "stars": 229135,
-      "pushedAt": "2027-01-01T12:50:43Z",
-      "c20": 72,
+      "stars": 230802,
+      "pushedAt": "2027-01-02T11:30:15Z",
+      "c20": 73,
       "c100": 31
     },
     {
       "key": "orkas",
       "name": "Orkas",
       "github": "https://github.com/Orkas-AI/Orkas",
-      "stars": 5590,
-      "pushedAt": "2026-12-31T22:35:17Z",
+      "stars": 5611,
+      "pushedAt": "2027-01-01T22:57:52Z",
       "c20": 8,
       "c100": 4
     },
@@ -204,8 +204,8 @@
       "key": "ovis",
       "name": "Ovis",
       "github": "https://github.com/devswha/ovis",
-      "stars": 2521,
-      "pushedAt": "2027-01-01T12:35:46Z",
+      "stars": 2529,
+      "pushedAt": "2027-01-02T11:29:34Z",
       "c20": 7,
       "c100": 1
     },
@@ -213,8 +213,8 @@
       "key": "paradev",
       "name": "Paradev (formerly Superset)",
       "github": "https://github.com/ParadevAI/Paradev",
-      "stars": 17792,
-      "pushedAt": "2027-01-01T12:28:15Z",
+      "stars": 17802,
+      "pushedAt": "2027-01-02T05:25:10Z",
       "c20": 9,
       "c100": 4
     },
@@ -222,8 +222,8 @@
       "key": "paseo",
       "name": "Paseo",
       "github": "https://github.com/getpaseo/paseo",
-      "stars": 29537,
-      "pushedAt": "2027-01-01T12:45:01Z",
+      "stars": 29595,
+      "pushedAt": "2027-01-02T11:30:47Z",
       "c20": 8,
       "c100": 3
     },
@@ -231,7 +231,7 @@
       "key": "pi-desktop",
       "name": "Pi Desktop",
       "github": "https://github.com/FaqFirebase/pi-desktop",
-      "stars": 522,
+      "stars": 521,
       "pushedAt": "2026-12-30T01:11:26Z",
       "c20": 6,
       "c100": 1
@@ -240,7 +240,7 @@
       "key": "pi-gui",
       "name": "pi-gui",
       "github": "https://github.com/minghinmatthewlam/pi-gui",
-      "stars": 1572,
+      "stars": 1571,
       "pushedAt": "2026-11-02T16:26:34Z",
       "c20": 3,
       "c100": 1
@@ -249,7 +249,7 @@
       "key": "synara",
       "name": "Synara",
       "github": "https://github.com/Emanuele-web04/synara",
-      "stars": 2499,
+      "stars": 2501,
       "pushedAt": "2026-12-30T12:42:08Z",
       "c20": 18,
       "c100": 8
@@ -258,17 +258,17 @@
       "key": "t3code",
       "name": "t3 code",
       "github": "https://github.com/pingdotgg/t3code",
-      "stars": 119956,
-      "pushedAt": "2027-01-01T12:49:21Z",
+      "stars": 120946,
+      "pushedAt": "2027-01-02T11:27:14Z",
       "c20": 65,
-      "c100": 18
+      "c100": 19
     },
     {
       "key": "warp",
       "name": "Warp",
       "github": "https://github.com/warpdotdev/warp",
       "stars": 66482,
-      "pushedAt": "2026-12-31T23:43:38Z",
+      "pushedAt": "2027-01-02T03:05:49Z",
       "c20": 29,
       "c100": 5
     }

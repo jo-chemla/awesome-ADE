@@ -16,42 +16,42 @@ Great resources:
 The leaderboard is regenerated daily from the GitHub API and keeps historical snapshots in [`stats/stats-history.json`](./stats/stats-history.json). It includes only tools with a public GitHub repository.
 
 <!-- DAILY_TABLE:START -->
-## GitHub activity leaderboard — 2027-01-01
+## GitHub activity leaderboard — 2027-01-02
 
 Ranked by GitHub stars. Activity fields are fetched daily from the GitHub API.
 
 | # | Tool | ★ Stars | Contributors ≥20 | Contributors ≥100 | Last push |
 | ---: | --- | ---: | ---: | ---: | --- |
-| 1 | [Hermes Desktop](https://github.com/NousResearch/hermes-agent) | 278,671 | 182 | 41 | today |
-| 2 | [OpenCode](https://github.com/anomalyco/opencode) | 238,495 | 44 | 26 | today |
-| 3 | [Orca](https://github.com/stablyai/orca) | 229,135 | 72 | 31 | today |
-| 4 | [t3 code](https://github.com/pingdotgg/t3code) | 119,956 | 65 | 18 | today |
-| 5 | [Warp](https://github.com/warpdotdev/warp) | 66,482 | 29 | 5 | yesterday |
-| 6 | [Multica](https://github.com/multica-ai/multica) | 62,635 | 21 | 8 | today |
-| 7 | [goose](https://github.com/aaif-goose/goose) | 58,440 | 45 | 14 | yesterday |
-| 8 | [AionUi](https://github.com/iOfficeAI/AionUi) | 35,106 | 24 | 10 | 2026-11-05 |
-| 9 | [Paseo](https://github.com/getpaseo/paseo) | 29,537 | 8 | 3 | today |
-| 10 | [Happy](https://github.com/slopus/happy) | 25,253 | 9 | 5 | today |
-| 11 | [Paradev (formerly Superset)](https://github.com/ParadevAI/Paradev) | 17,792 | 9 | 4 | today |
-| 12 | [Orchestrator.inc (formerly Agent Orchestrator)](https://github.com/OrchestratorInc/agent-orchestrator) | 16,384 | 37 | 14 | today |
-| 13 | [Claude Code UI (CloudCLI)](https://github.com/siteboon/claudecodeui) | 15,190 | 2 | 2 | 2d ago |
-| 14 | [OpenChamber](https://github.com/openchamber/openchamber) | 14,197 | 31 | 8 | today |
-| 15 | [bb](https://github.com/get-bb/bb) | 7,266 | 11 | 6 | today |
-| 16 | [Emdash](https://github.com/generalaction/emdash) | 6,428 | 21 | 6 | yesterday |
-| 17 | [Orkas](https://github.com/Orkas-AI/Orkas) | 5,590 | 8 | 4 | yesterday |
-| 18 | [MonoCode](https://github.com/hardbeat920/monocode) | 4,610 | 5 | 1 | 2d ago |
-| 19 | [Herdr app](https://github.com/herdrdev/herdr-app) | 4,506 | 1 | 1 | yesterday |
-| 20 | [Ovis](https://github.com/devswha/ovis) | 2,521 | 7 | 1 | today |
-| 21 | [Herdr UI (herdr-gpui)](https://github.com/penso/herdr-gpui) | 2,518 | 13 | 2 | today |
-| 22 | [Synara](https://github.com/Emanuele-web04/synara) | 2,499 | 18 | 8 | 2d ago |
+| 1 | [Hermes Desktop](https://github.com/NousResearch/hermes-agent) | 278,930 | 182 | 41 | today |
+| 2 | [OpenCode](https://github.com/anomalyco/opencode) | 238,838 | 44 | 26 | today |
+| 3 | [Orca](https://github.com/stablyai/orca) | 230,802 | 73 | 31 | today |
+| 4 | [t3 code](https://github.com/pingdotgg/t3code) | 120,946 | 65 | 19 | today |
+| 5 | [Warp](https://github.com/warpdotdev/warp) | 66,482 | 29 | 5 | today |
+| 6 | [Multica](https://github.com/multica-ai/multica) | 62,691 | 21 | 8 | today |
+| 7 | [goose](https://github.com/aaif-goose/goose) | 58,465 | 45 | 14 | yesterday |
+| 8 | [AionUi](https://github.com/iOfficeAI/AionUi) | 35,108 | 24 | 10 | 2026-11-05 |
+| 9 | [Paseo](https://github.com/getpaseo/paseo) | 29,595 | 8 | 3 | today |
+| 10 | [Happy](https://github.com/slopus/happy) | 25,272 | 9 | 5 | today |
+| 11 | [Paradev (formerly Superset)](https://github.com/ParadevAI/Paradev) | 17,802 | 9 | 4 | today |
+| 12 | [Orchestrator.inc (formerly Agent Orchestrator)](https://github.com/OrchestratorInc/agent-orchestrator) | 16,413 | 37 | 15 | today |
+| 13 | [Claude Code UI (CloudCLI)](https://github.com/siteboon/claudecodeui) | 15,194 | 2 | 2 | 3d ago |
+| 14 | [OpenChamber](https://github.com/openchamber/openchamber) | 14,220 | 31 | 8 | today |
+| 15 | [bb](https://github.com/get-bb/bb) | 7,309 | 11 | 6 | today |
+| 16 | [Emdash](https://github.com/generalaction/emdash) | 6,432 | 21 | 6 | 2d ago |
+| 17 | [Orkas](https://github.com/Orkas-AI/Orkas) | 5,611 | 8 | 4 | yesterday |
+| 18 | [MonoCode](https://github.com/hardbeat920/monocode) | 4,610 | 5 | 1 | today |
+| 19 | [Herdr app](https://github.com/herdrdev/herdr-app) | 4,524 | 1 | 1 | yesterday |
+| 20 | [Ovis](https://github.com/devswha/ovis) | 2,529 | 7 | 1 | today |
+| 21 | [Herdr UI (herdr-gpui)](https://github.com/penso/herdr-gpui) | 2,524 | 13 | 2 | today |
+| 22 | [Synara](https://github.com/Emanuele-web04/synara) | 2,501 | 18 | 8 | 3d ago |
 | 23 | [Xum (formerly Mux)](https://github.com/coder/xum) | 2,096 | 10 | 5 | today |
-| 24 | [pi-gui](https://github.com/minghinmatthewlam/pi-gui) | 1,572 | 3 | 1 | 2026-11-02 |
-| 25 | [Jean](https://github.com/coollabsio/jean) | 1,498 | 3 | 1 | yesterday |
-| 26 | [Orbital](https://github.com/zqiren/Orbital) | 1,341 | 2 | 2 | yesterday |
-| 27 | [49Agents](https://github.com/alpbahadur/49Agents) | 593 | 3 | 1 | 7d ago |
-| 28 | [Pi Desktop](https://github.com/FaqFirebase/pi-desktop) | 522 | 6 | 1 | 2d ago |
-| 29 | [CodeAlta](https://github.com/CodeAlta/CodeAlta) | 433 | 5 | 1 | 2d ago |
-| 30 | [ADE](https://github.com/arul28/ADE) | 154 | 3 | 1 | today |
+| 24 | [pi-gui](https://github.com/minghinmatthewlam/pi-gui) | 1,571 | 3 | 1 | 2026-11-02 |
+| 25 | [Jean](https://github.com/coollabsio/jean) | 1,498 | 3 | 1 | today |
+| 26 | [Orbital](https://github.com/zqiren/Orbital) | 1,341 | 2 | 2 | 2d ago |
+| 27 | [49Agents](https://github.com/alpbahadur/49Agents) | 593 | 3 | 1 | 8d ago |
+| 28 | [Pi Desktop](https://github.com/FaqFirebase/pi-desktop) | 521 | 6 | 1 | 3d ago |
+| 29 | [CodeAlta](https://github.com/CodeAlta/CodeAlta) | 437 | 5 | 1 | 3d ago |
+| 30 | [ADE](https://github.com/arul28/ADE) | 156 | 3 | 1 | today |
 
 [Raw daily JSON](./stats/daily.json) · [Full stats history](./stats/stats-history.json)
 <!-- DAILY_TABLE:END -->
